@@ -13,7 +13,7 @@ A glass now-playing widget for the Windows desktop, with word-by-word synced lyr
 
 <br>
 
-<a href="https://github.com/TevadYt/spotify-glassify-widget/releases/latest">
+<a href="https://github.com/7jrb/spotify-glassify-widget/releases/latest">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/media/headers/download-dark.svg">
     <img src=".github/media/headers/download-light.svg" height="50" alt="Download for Windows">
@@ -22,9 +22,9 @@ A glass now-playing widget for the Windows desktop, with word-by-word synced lyr
 
 <br><br>
 
-[![Latest release](https://img.shields.io/github/v/release/TevadYt/spotify-glassify-widget?style=flat-square&label=release&color=9cc2ff&labelColor=08090d)](https://github.com/TevadYt/spotify-glassify-widget/releases/latest)
-[![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FTevadYt%2Fspotify-glassify-widget%2Fbadges%2Fdownloads.json&style=flat-square&cacheSeconds=3600)](https://github.com/TevadYt/spotify-glassify-widget/releases)
-[![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-9cc2ff?style=flat-square&labelColor=08090d)](https://github.com/TevadYt/spotify-glassify-widget/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/7jrb/spotify-glassify-widget?style=flat-square&label=release&color=9cc2ff&labelColor=08090d)](https://github.com/7jrb/spotify-glassify-widget/releases/latest)
+[![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2F7jrb%2Fspotify-glassify-widget%2Fbadges%2Fdownloads.json&style=flat-square&cacheSeconds=3600)](https://github.com/7jrb/spotify-glassify-widget/releases)
+[![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-9cc2ff?style=flat-square&labelColor=08090d)](https://github.com/7jrb/spotify-glassify-widget/releases/latest)
 
 <br>
 
@@ -115,7 +115,7 @@ The widget snaps to screen edges, can tuck away at the edge until you need it, a
   <img src=".github/media/headers/install-light.svg" height="44" alt="Install in three steps">
 </picture>
 
-1. Download **`Spotify-Glassify-Widget-Setup-<version>.exe`** from the [latest release](https://github.com/TevadYt/spotify-glassify-widget/releases/latest).
+1. Download **`Spotify-Glassify-Widget-Setup-<version>.exe`** from the [latest release](https://github.com/7jrb/spotify-glassify-widget/releases/latest).
 2. Run it and choose **Install Now**.
 3. Play something.
 
@@ -128,5 +128,5 @@ Windows may show a SmartScreen notice the first time you run a new app. Choose *
 ---
 
 <div align="center">
-<sub>Made by <a href="https://github.com/TevadYt">Tevad</a>.<br>SGlassify is an independent project. It is not affiliated with or endorsed by Spotify, SoundCloud, Apple, Google, Deezer or Discord.</sub>
+<sub>Made by <a href="https://github.com/7jrb">Tevad</a>.<br>SGlassify is an independent project. It is not affiliated with or endorsed by Spotify, SoundCloud, Apple, Google, Deezer or Discord.</sub>
 </div>
